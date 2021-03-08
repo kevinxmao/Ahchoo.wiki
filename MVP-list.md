@@ -7,8 +7,8 @@
 > * User can view current portfolio value and a chart dynamically changed according to selected time frame
 > * User can view various lists and items of watchlist
 5. ### Asset/Stock Detail
-6. Watchlist
-7. Asset/Stock Search
+6. ### Watchlist
+7. ### Asset/Stock Search
 
 ### Bonus
 > * Popular Lists
