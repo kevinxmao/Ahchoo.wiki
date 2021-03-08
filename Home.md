@@ -1,6 +1,6 @@
-Welcome to the BuyHighSellLow wiki!
+Welcome to the Ahchoo wiki!
 
-# BuyHighSellLow Design Document
+# Ahchoo Design Document
 
 * [MVP List](https://github.com/kevinxmao/BuyHighSellLow/wiki/MVP-list)
 * Schema
