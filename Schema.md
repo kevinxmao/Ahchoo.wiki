@@ -13,6 +13,7 @@
 | `created_at` | datetime | not null
 | `updated_at` | datetime | not null
 
+
 ## `tickers`
 
 | column | data type | attributes
@@ -22,6 +23,7 @@
 | `company` | string | not null, indexed, unique
 | `created_at` | datetime | not null
 | `updated_at` | datetime | not null
+
 
 ## `portfolios`
 
