@@ -1,0 +1,33 @@
+## `users`
+
+| column | data type | attributes
+| ----------- | ----------- | ----------- |
+| `id` | bigint | not null, primary key
+| `username` | string | not null, indexed, unique
+| `email` | string | not null
+| `first_name`| string | not null
+| `last_name`| string | not null
+| `password_digest` | string | not null
+| `session_token` | string | not null, indexed, unique
+| `funds` | integer | not null
+| `created_at` | datetime | not null
+| `updated_at` | datetime | not null
+
+## `tickers`
+
+| column | data type | attributes
+| ----------- | ----------- | ----------- |
+| `id` | bigint | not null, primary key
+| `ticker` | string | not null, indexed, unique
+| `company` | string | not null, indexed, unique
+| `created_at` | datetime | not null
+| `updated_at` | datetime | not null
+
+## `portfolios`
+
+| column | data type | attributes
+| ----------- | ----------- | ----------- |
+| `id` | bigint | not null, primary key
+| `user_id` | integer | not null, foreign key, indexed
+| `created_at` | datetime | not null
+| `updated_at` | datetime | not null
