@@ -5,3 +5,6 @@ Welcome to the Ahchoo wiki!
 
 * [MVP List](https://github.com/kevinxmao/BuyHighSellLow/wiki/MVP-list)
 * [Schema](https://github.com/kevinxmao/BuyHighSellLow/wiki/Schema)
+* Backend Route
+* Frontend Routes and Components
+* [Sample State](https://github.com/kevinxmao/Ahchoo/wiki/Sample-State)
