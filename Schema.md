@@ -13,6 +13,7 @@
 | `created_at` | datetime | not null
 | `updated_at` | datetime | not null
 
+***
 
 ## `tickers`
 
@@ -24,12 +25,55 @@
 | `created_at` | datetime | not null
 | `updated_at` | datetime | not null
 
+***
 
 ## `portfolios`
 
 | column | data type | attributes
 | ----------- | ----------- | ----------- |
 | `id` | bigint | not null, primary key
-| `user_id` | integer | not null, foreign key, indexed
+| `user_id` | integer | not null, foreign key, indexed, unique
+| `value` | integer | not null
 | `created_at` | datetime | not null
 | `updated_at` | datetime | not null
+
+***
+
+## `holdings`
+
+| column | data type | attributes
+| ----------- | ----------- | ----------- |
+| `id` | bigint | not null, primary key
+| `portfolio_id` | integer | not null, foreign key, indexed
+| `ticker_id` | integer | not null, foreign key, indexed
+| `quantity` | integer | not null
+| `created_at` | datetime | not null
+| `updated_at` | datetime | not null
+
+index on [`portfolio_id`, `ticker_id`]
+
+***
+
+## `watchlists`
+
+| column | data type | attributes
+| ----------- | ----------- | ----------- |
+| `id` | bigint | not null, primary key
+| `name` | string | not null, indexed, unique
+| `user_id` | string | not null
+| `created_at` | datetime | not null
+| `updated_at` | datetime | not null
+
+***
+
+## `watchlist_joins`
+
+| column | data type | attributes
+| ----------- | ----------- | ----------- |
+| `id` | bigint | not null, primary key
+| `watchlist_id` | integer | not null, foreign key, indexed
+| `ticker_id` | integer | not null, foreign key, indexed
+| `created_at` | datetime | not null
+| `updated_at` | datetime | not null
+
+index on [`watchlist_id`, `ticker_id`]
