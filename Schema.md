@@ -51,6 +51,19 @@
 
 index on [`portfolio_id`, `ticker_id`]
 
+*** `executions`
+
+| column | data type | attributes
+| ----------- | ----------- | ----------- |
+| `id` | bigint | not null, primary key
+| `ticker_id` | integer | not null, foreign key, indexed
+| `user_id` | string | not null, foreign key, indexed
+| `quantity` | integer | not null
+| `price` | integer | not null
+| `type` | string | not null
+| `created_at` | datetime | not null
+| `updated_at` | datetime | not null
+
 ***
 
 ## `watchlists`
