@@ -63,7 +63,9 @@ index on [`portfolio_id`, `ticker_id`]
 * `belongs_to` `portfolio`
 * `belongs_to` `ticker`
 
-*** `executions`
+*** 
+
+## `executions`
 
 | column | data type | attributes
 | ----------- | ----------- | ----------- |
