@@ -58,6 +58,8 @@
   },
   ui: {
     loading: true/false,
+    modals: {},
+    dropDowns: {}
   },
   errors: {
     login: ['Invalid credential'],
