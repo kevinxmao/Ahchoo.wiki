@@ -8,7 +8,7 @@
 | `last_name`| string | not null
 | `password_digest` | string | not null
 | `session_token` | string | not null, indexed, unique
-| `funds` | integer | not null
+| `funds` | float | not null
 | `created_at` | datetime | not null
 | `updated_at` | datetime | not null
 
