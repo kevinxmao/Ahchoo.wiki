@@ -62,8 +62,7 @@
     dropDowns: {}
   },
   errors: {
-    login: ['Invalid credential'],
-    signup: ['Email already registered', 'Password too short'],
+    session: ['Invalid credential'],
     search: ['Not found'],
     trade: ['Not executable at this time']
   },
