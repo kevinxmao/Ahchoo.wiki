@@ -2,8 +2,8 @@
 
 * `/`
   * `Splash`
-  * `Footer`
-  * `Navbar`
+  * `SplashFooter`
+  * `SplashNavbar`
 * `/login`
   * `SessionForm`
 * `/signup`
