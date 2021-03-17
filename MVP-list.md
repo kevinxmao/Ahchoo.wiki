@@ -7,7 +7,7 @@
 > * Error information on unsuccessful login
 > * User can create new account
 > * Error information on unsuccessful signup
-> * Make available a demo user to experience Aichoo Investment App
+> * Make available a demo user to experience Ahchoo Investment App
 
 3. ### User dashboard + Portfolio (3/19/2020, 2 days)
 > * User can view current portfolio value
