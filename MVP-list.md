@@ -11,7 +11,6 @@
 
 3. ### User dashboard + Portfolio (3/19/2020, 2 days)
 > * User can view current portfolio value
-> * User can view various lists and items of watchlist
 > * User can see buying power on screen
 > * User can see navigation bar with links to Portfolio, Account, Messages
 > * User can search asset/stock
