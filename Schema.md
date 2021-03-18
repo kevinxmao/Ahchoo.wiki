@@ -12,8 +12,8 @@
 | `created_at` | datetime | not null
 | `updated_at` | datetime | not null
 
-* `has_one` `portfolio`
-* `has_many :through` `holdings`
+* `has_many` `holdings`
+* `has_many :through` `owned_tickers`
 * `has_many` `watchlists`
 * `has_many :through` `watchlist_tickers`
 
@@ -33,34 +33,19 @@
 
 ***
 
-## `portfolios`
-
-| column | data type | attributes
-| ----------- | ----------- | ----------- |
-| `id` | bigint | not null, primary key
-| `user_id` | integer | not null, foreign key, indexed, unique
-| `value` | integer | not null
-| `created_at` | datetime | not null
-| `updated_at` | datetime | not null
-
-* `belongs_to` `user`
-* `has_many` `holdings`
-
-***
-
 ## `holdings`
 
 | column | data type | attributes
 | ----------- | ----------- | ----------- |
 | `id` | bigint | not null, primary key
-| `portfolio_id` | integer | not null, foreign key, indexed
+| `user_id` | integer | not null, foreign key, indexed
 | `ticker_id` | integer | not null, foreign key, indexed
 | `quantity` | integer | not null
 | `created_at` | datetime | not null
 | `updated_at` | datetime | not null
 
-index on [`portfolio_id`, `ticker_id`]
-* `belongs_to` `portfolio`
+index on [`user_id`, `ticker_id`]
+* `belongs_to` `user`
 * `belongs_to` `ticker`
 
 *** 
