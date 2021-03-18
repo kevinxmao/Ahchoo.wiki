@@ -9,13 +9,6 @@
           lastName: "Chappelle",
           funds: 12000
         },
-        18: {
-          id: 18,
-          email: "ahchoo2@invest.com ",
-          firstName: "John",
-          lastName: "Doe",
-          funds: 450
-        }
       },
       holdings: {
         2: {
