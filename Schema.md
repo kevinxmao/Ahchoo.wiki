@@ -40,7 +40,7 @@
 | `id` | bigint | not null, primary key
 | `user_id` | integer | not null, foreign key, indexed
 | `ticker_id` | integer | not null, foreign key, indexed
-| `quantity` | integer | not null
+| `quantity` | float | not null
 | `created_at` | datetime | not null
 | `updated_at` | datetime | not null
 
