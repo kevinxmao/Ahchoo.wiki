@@ -13,7 +13,6 @@
 > * User can view current portfolio value
 > * User can see buying power on screen
 > * User can see navigation bar with links to Portfolio, Account
-> * User can search asset/stock
 
 4. ### Asset/Stock Detail (3/21/2020, 2 days)
 > * User has option to buy asset on asset page
