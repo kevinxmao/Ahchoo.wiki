@@ -32,6 +32,7 @@
 7. ### A production README (3/25/2020, 1 day)
 
 ### Bonus
+> * Live update using web socket
 > * Popular Lists
 > * Related News Updates
 > * Visualization of chart dynamically changing according to selected timeframe.
